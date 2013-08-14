@@ -20,3 +20,5 @@ skosplay.thesaurus.directory=/home/thomas/skosplay/data
 #### skosplay.concepts.limit ####
 
 * Maximum number of concepts that the installation can process
+* Exemple :
+skosplay.concepts.limit=5000
