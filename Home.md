@@ -4,7 +4,7 @@ This is the code repository for code created by Thomas Francart at [Sparna](http
 
 ## SKOS Play
 
-* How to install SKOS Play locally on your Tomcat
+* [How to install SKOS Play locally on your Tomcat](HowTo-SKOSPlayOnTomcat)
 
 ## RDF & Sesame tools
 
