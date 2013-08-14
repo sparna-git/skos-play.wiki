@@ -1,5 +1,7 @@
 # How to install SKOS Play on your own Tomcat 7 server #
 
+The hosted version of SKOS Play is limited to 5000 concepts. To install an unrestricted version of SKOS Play on your machine, follow the following procedure.
+
 ### Quick version ###
 
 1. Download the SKOS Play application here and copy it in your Tomcat webapps folder
