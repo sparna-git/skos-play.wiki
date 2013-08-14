@@ -2,8 +2,8 @@
 
 The hosted version of SKOS Play is limited to 5000 concepts. To install an unrestricted version of SKOS Play on your machine, follow the following procedure.
 
-### Quick version ###
+### Short version ###
 
-1. Download the SKOS Play application here and copy it in your Tomcat webapps folder
+1. Download the [SKOS Play application](https://bitbucket.org/tfrancart/sparna/downloads) and copy it in your Tomcat webapps folder
 2. Create a file named "skosplay-application.properties" under <tomcat>/bin. Leave this file empty.
-3. That's it. You can access http://localhost:8080/skos-play
+3. That's it. Start Tomcat and you can access http://localhost:8080/skos-play
