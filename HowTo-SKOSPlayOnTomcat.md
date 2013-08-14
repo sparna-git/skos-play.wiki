@@ -16,4 +16,5 @@ The hosted version of SKOS Play is limited to 5000 concepts. To install an unres
 3. Unzip Tomcat
 4. Copy skos-play-<version>.war under <tomcat>/webapps and **rename it skos-play.war**
 5. Create a file named "skosplay-application.properties" under <tomcat>/bin. Leave this file empty.
+6. Start tomcat by running <tomcat>/bin/startup.[bat | sh] 
 6. That's it. Start Tomcat and you can access http://localhost:8080/skos-play
