@@ -8,5 +8,10 @@ You will need Java and Maven installed on your machine to compile SKOS Play.
 
 ## Compile ##
 
+
+```
+#!cmd
+
   cd sparna/fr.sparna
   mvn clean install
+```
