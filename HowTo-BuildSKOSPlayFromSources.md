@@ -4,9 +4,9 @@ You will need Java and Maven installed on your machine to compile SKOS Play.
 
 ## checkout the source code ##
 
-git clone https://bitbucket.org/tfrancart/sparna.git
+  git clone https://bitbucket.org/tfrancart/sparna.git
 
 ## Compile ##
 
-cd sparna/fr.sparna
-mvn clean install
+  cd sparna/fr.sparna
+  mvn clean install
