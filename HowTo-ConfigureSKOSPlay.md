@@ -14,7 +14,7 @@ SKOS Play is configured with a main properties file called skosplay-application.
 
 #### skosplay.thesaurus.directory ####
 
-* Path to the directory containing additionnal thesaurus examples
+* Path to the directory containing additionnal thesaurus examples. This directory should contain one subdirectory for every thesaurus you wish to make available by default in the application. Each subdirectory should contain one or more RDF files containing the thesaurus data.
 * Exemple :
 skosplay.thesaurus.directory=/home/thomas/skosplay/data
 
