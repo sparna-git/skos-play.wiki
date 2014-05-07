@@ -6,8 +6,9 @@ SKOS Play is configured with a main properties file called skosplay-application.
 
 ### Where is located skosplay-application.properties ? ###
 
-1. By default, the application tries to read the system property "skosplay.home", and tries to read the configuration file under <skosplay.home>/conf/skosplay-application.properties;
-2. If the "skosplay.home" system property is not present, the application tries to read the file skosplay-application.properties in the current folder; this defaults to the Tomcat bin directory;
+1. If that file is not present, the application assumes default or empty values for every properties.
+2. By default, the application tries to read the system property "skosplay.home", and tries to read the configuration file under <skosplay.home>/conf/skosplay-application.properties;
+3. If the "skosplay.home" system property is not present, the application tries to read the file skosplay-application.properties in the current folder; this defaults to the Tomcat "bin" directory if you have installed tomcat manually (not with the packages);
 
 ### Configuration properties ###
 
