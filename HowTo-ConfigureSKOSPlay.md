@@ -16,7 +16,7 @@ SKOS Play is configured with a main properties file called skosplay-application.
 #!bash
 
 
-JAVA_OPTS="-Djava.awt.headless=true -Xmx1024m -Xms256m -XX:+UseConcMarkSweepGC -Dskosplay.home=/var/lib/tomcat7/skosplay -Dfile.encoding=UTF-8"
+    JAVA_OPTS="-Djava.awt.headless=true -Xmx1024m -Xms256m -XX:+UseConcMarkSweepGC -Dskosplay.home=/var/lib/tomcat7/skosplay -Dfile.encoding=UTF-8"
 ```
 
 3. If the "skosplay.home" system property is not present, the application tries to read the file skosplay-application.properties in the current folder; this defaults to the Tomcat "bin" directory if you have installed tomcat manually (not with the packages);
