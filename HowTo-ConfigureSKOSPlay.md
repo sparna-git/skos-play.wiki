@@ -7,7 +7,18 @@ SKOS Play is configured with a main properties file called skosplay-application.
 ### Where is located skosplay-application.properties ? ###
 
 1. If that file is not present, the application assumes default or empty values for every properties.
-2. By default, the application tries to read the system property "skosplay.home", and tries to read the configuration file under <skosplay.home>/conf/skosplay-application.properties;
+2. By default, the application tries to read the system property "skosplay.home", and tries to read the configuration file under <skosplay.home>/conf/skosplay-application.properties; to set the system property "skosplay.home", you typically need to insert an option "-Dskosplay.home=/where/skosplay/config/lives" to the Java command line that runs Tomcat. Typically this is done either with :
+  - if you installed Tomcat manually (not through the package), create and edit a setenv.[sh | bat] file in Tomcat bin directory, and assign the JAVA_OPTS variable in it. More details in [Tomcat documentation](http://tomcat.apache.org/tomcat-7.0-doc/RUNNING.txt);
+  - if you installed Tomcat using a package on Linux (Ubuntu), the Tomcat startup scripts reads a config file in /etc/default/tomcat7, in which the JAVA_OPTS option is defined. Edit this line, that can typically look like this :
+
+```
+#!bash
+
+
+JAVA_OPTS="-Djava.awt.headless=true -Xmx1024m -Xms256m -XX:+UseConcMarkSweepGC -Dskosplay.home=/var/lib/tomcat7/skosplay -Dfile.encoding=UTF-8"
+```
+
+
 3. If the "skosplay.home" system property is not present, the application tries to read the file skosplay-application.properties in the current folder; this defaults to the Tomcat "bin" directory if you have installed tomcat manually (not with the packages);
 
 ### Configuration properties ###
