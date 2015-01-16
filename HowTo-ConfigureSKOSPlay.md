@@ -32,3 +32,9 @@ skosplay.thesaurus.directory=/home/thomas/skosplay/data
 * Maximum number of concepts that the installation can process
 * Exemple :
 skosplay.concepts.limit=5000
+
+#### skosplay.display.disabled ####
+
+* comma-separated list of display identifier to exclude from the list of possible displays. Possible values are :
+** a
+** b
