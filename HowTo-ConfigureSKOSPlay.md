@@ -37,7 +37,13 @@ skosplay.thesaurus.directory=/home/thomas/skosplay/data
 
 * Maximum number of concepts that the installation can process
 * Exemple :
+
+```
+#!java
+
 skosplay.concepts.limit=5000
+```
+
 
 #### skosplay.display.disabled ####
 
@@ -54,4 +60,9 @@ skosplay.concepts.limit=5000
     * ALIGNMENT_ALPHA
     * ALIGNMENT_BY_SCHEME
 * Exemple :
+
+```
+#!java
+
 skosplay.display.disabled=ALIGNMENT_ALPHA, ALIGNMENT_BY_SCHEME
+```
