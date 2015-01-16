@@ -36,5 +36,5 @@ skosplay.concepts.limit=5000
 #### skosplay.display.disabled ####
 
 * comma-separated list of display identifier to exclude from the list of possible displays. Possible values are :
-** a
-** b
+  * a
+  * b
