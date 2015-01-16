@@ -25,7 +25,7 @@ JAVA_OPTS="-Djava.awt.headless=true -Xmx1024m -Xms256m -XX:+UseConcMarkSweepGC -
 
 * Path to the directory containing additionnal thesaurus examples. This directory should contain one subdirectory for every thesaurus you wish to make available by default in the application. Each subdirectory should contain one or more RDF files containing the thesaurus data.
 * Exemple :
-skosplay.thesaurus.directory=/home/thomas/skosplay/data
+    skosplay.thesaurus.directory=/home/thomas/skosplay/data
 
 #### skosplay.concepts.limit ####
 
