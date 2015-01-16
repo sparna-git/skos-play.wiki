@@ -66,3 +66,20 @@ skosplay.concepts.limit=5000
 # disable the options to display alignments
 skosplay.display.disabled=ALIGNMENT_ALPHA, ALIGNMENT_BY_SCHEME
 ```
+
+
+#### skosplay.viz.disabled ####
+
+* comma-separated list of visualisation identifiers to exclude from the list of possible visualisations. Possible values are :
+    * PARTITION
+    * TREELAYOUT
+    * SUNBURST
+    * AUTOCOMPLETE
+
+* Exemple :
+
+```
+#!properties
+# disable the autocomplete field generation
+skosplay.viz.disabled=AUTOCOMPLETE
+```
