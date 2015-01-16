@@ -36,5 +36,16 @@ skosplay.concepts.limit=5000
 #### skosplay.display.disabled ####
 
 * comma-separated list of display identifier to exclude from the list of possible displays. Possible values are :
-    * a
-    * b
+    * CONCEPTLISTING
+    * TRANSLATION_TABLE
+    * ALPHABETICAL
+    * ALPHABETICAL_EXPANDED
+    * HIERARCHICAL
+    * COMPLETE_MONOLINGUAL
+    * COMPLETE_MULTILINGUAL
+    * PERMUTED_INDEX
+    * KWIC_INDEX
+    * ALIGNMENT_ALPHA
+    * ALIGNMENT_BY_SCHEME
+* Exemple :
+skosplay.display.disabled=ALIGNMENT_ALPHA, ALIGNMENT_BY_SCHEME
