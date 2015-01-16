@@ -63,6 +63,6 @@ skosplay.concepts.limit=5000
 
 ```
 #!java
-
+# disable the alignment options
 skosplay.display.disabled=ALIGNMENT_ALPHA, ALIGNMENT_BY_SCHEME
 ```
