@@ -83,3 +83,9 @@ skosplay.display.disabled=ALIGNMENT_ALPHA, ALIGNMENT_BY_SCHEME
 # disable the autocomplete field generation
 skosplay.viz.disabled=AUTOCOMPLETE
 ```
+
+#### skosplay.mode.publishing ####
+
+* set the application in publishing-only mode. In publishing mode :
+    * the user can only select a vocabulary from the ones included in the application (other input methods, like file upload, are disabled);
+    * advanced options panel is hidden;
