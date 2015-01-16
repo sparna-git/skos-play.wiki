@@ -27,7 +27,7 @@ JAVA_OPTS="-Djava.awt.headless=true -Xmx1024m -Xms256m -XX:+UseConcMarkSweepGC -
 * Exemple :
 
 ```
-#!java
+#!properties
 
 skosplay.thesaurus.directory=/home/thomas/skosplay/data
 ```
@@ -39,7 +39,7 @@ skosplay.thesaurus.directory=/home/thomas/skosplay/data
 * Exemple :
 
 ```
-#!java
+#!properties
 
 skosplay.concepts.limit=5000
 ```
