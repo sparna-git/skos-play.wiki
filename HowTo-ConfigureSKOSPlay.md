@@ -84,6 +84,20 @@ skosplay.display.disabled=ALIGNMENT_ALPHA, ALIGNMENT_BY_SCHEME
 skosplay.viz.disabled=AUTOCOMPLETE
 ```
 
+#### skosplay.output.disabled ####
+
+* an output type (PDF or HTML) to disable. Typically used to disable PDF rendering. Onely one value is allowed. Possible values are :
+    * PDF
+    * HTML
+
+* Exemple :
+
+```
+#!properties
+# disable the PDF output
+skosplay.output.disabled=PDF
+```
+
 #### skosplay.mode.publishing ####
 
 * A boolean value to set the application in publishing-only mode. False by default. In publishing mode :
