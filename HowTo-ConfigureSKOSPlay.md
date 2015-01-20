@@ -109,3 +109,13 @@ skosplay.output.disabled=PDF
 #!properties
 skosplay.mode.publishing=true
 ```
+
+#### skosplay.customCss.path ####
+
+* Path to a CSS file on the disk to customize the screen rendering.
+* Exemple :
+
+```
+#!properties
+skosplay.customCss.path=${skosplay.home}/style/myCustomCss.css
+```
