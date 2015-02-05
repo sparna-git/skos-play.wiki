@@ -119,3 +119,13 @@ skosplay.mode.publishing=true
 #!properties
 skosplay.customCss.path=${skosplay.home}/style/myCustomCss.css
 ```
+
+#### skosplay.application.title ####
+
+* Title that will be inserted in the application pages
+* Exemple :
+
+```
+#!properties
+skosplay.application.title=SKOS Play! Thesaurus & Taxonomies
+```
