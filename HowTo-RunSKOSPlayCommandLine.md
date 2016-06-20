@@ -1,6 +1,6 @@
 # How to run SKOS Play from the command line ?
 
-Starting with version 0.7.0, SKOS Play comes with a **command-line application to generate PDF and HTML reports from SKOS files**.
+Starting with version 0.7.0, SKOS Play comes with a **command-line application to generate PDF and HTML reports from SKOS files**. This allows to easily integrate the generation of such files in a vocabulary publishing process/script.
 
 ## Instructions
 
