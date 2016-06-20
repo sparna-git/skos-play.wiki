@@ -2,7 +2,7 @@
 
 Starting with version 0.7.0, SKOS Play comes with a command-line application allowing to process SKOS files in scripts from the command-line.
 
-# Instructions
+## Instructions
 
 1. Download the file skos-play-cli-x.y.z-onejar.jar from the [download section](https://bitbucket.org/tfrancart/sparna/downloads);
 2. Make sure you have Java >= 6 installed and available;
@@ -12,7 +12,33 @@ Starting with version 0.7.0, SKOS Play comes with a command-line application all
 #!bash
 java -jar skos-play-cli-x.y.z-onejar.jar
 ```
-You should see the following help message :
+You should see the help message given below in Annex.
+
+4. Make sure you have a SKOS file available somewhere, and try some of the commands :
+
+Generate an alphabetical index in PDF (adjust the path to the file and the 2-letters language code) :
+
+```
+#!bash
+java -jar skos-play-cli-0.7.0-onejar.jar alphabetical -i /path/to/skos/file.rdf -o alphabetical.pdf -l en
+```
+
+Generate a hierarchical index in HTML (adjust the path to the file and the 2-letters language code) :
+
+```
+#!bash
+java -jar skos-play-cli-0.7.0-onejar.jar hierarchical -i /path/to/skos/file.rdf -o hierarchy.html -f html -l en
+```
+
+Generate a complete multilingual index in PDF, including alphabetical index, hierarchy, and translation tables (adjust the path to the file and the 2-letters language code) :
+
+```
+#!bash
+java -jar skos-play-cli-0.7.0-onejar.jar complete -i /path/to/skos/file.rdf -o complete -l en -m
+```
+
+## Full help message of version 0.7.0
+
 
 ```
 #!bash
