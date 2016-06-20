@@ -41,7 +41,6 @@ java -jar skos-play-cli-0.7.0-onejar.jar complete -i /path/to/skos/file.rdf -o c
 
 
 ```
-#!bash
 Usage: <main class> [options] [command] [command options]
   Options:
     -h, --help
