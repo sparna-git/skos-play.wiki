@@ -8,7 +8,7 @@
 2. Make sure you have Java >= 8 installed and available;
 3. Open a terminal/prompt where you downloaded the command-line application, and run :
 
-  ```
-  #!bash
-  java -jar xls2skos-x.y.z-onejar.jar
-  ```
+```
+#!bash
+java -jar xls2skos-x.y.z-onejar.jar
+```
