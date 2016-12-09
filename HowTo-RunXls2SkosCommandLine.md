@@ -13,12 +13,15 @@
 java -jar xls2skos-x.y.z-onejar.jar
 ```
 You should see the help message given below, with all the options documented.
+
 4. Create an Excel file from the [formatting instructions in the documentation](http://labs.sparna.fr/skos-play/convert#documentation).
 5. Run a command similar to this one to generate a SKOS file from the Excel file
+
 ```
 #!bash
 java -jar xls2skos-x.y.z-onejar.jar convert -i path_to_excel_file.xlsx -o output_rdf.ttl -l en 
 ```
+
 6. Adjust the parameters as appropriate (you can output multiple files in a directory for example).
 
 ## Parameters documentation
