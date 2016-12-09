@@ -1,5 +1,5 @@
-# Sparna code repository
+# Sparna Applications Wiki
 
-This is the code repository for code created by Thomas Francart at [Sparna](http://www.sparna.fr).
+This is the documentation wiki for the applications created by Thomas Francart at [Sparna](http://www.sparna.fr).
 
-
+# [SKOS Play](SKOS Play)
