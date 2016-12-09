@@ -1,6 +1,7 @@
 # SKOS Play
 
 [SKOS Play](http://labs.sparna.fr/skos-play) is an online application for displaying and printing SKOS thesaurus and taxonomies, and convert Excel files to SKOS.
+This documentation will help you go beyond the online application, to integrate SKOS Play in larger projects where you need to run it from the command line, install a local server, or customize the application.
 
 ## Using SKOS Play
 
