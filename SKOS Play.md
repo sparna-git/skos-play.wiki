@@ -5,7 +5,8 @@ This documentation will help you go beyond the online application, to integrate 
 
 ## Using SKOS Play
 
-* [Running SKOS Play from the command line](HowTo-RunSKOSPlayCommandLine)
+* [Running SKOS Play from the command line](HowTo-RunSKOSPlayCommandLine) to generate PDFs and HTML
+* [Running xls2skos from the command line](HowTo-RunXls2SkosCommandLine) to convert Excel files to SKOS
 
 ## Installing SKOS Play locally
 
