@@ -13,7 +13,7 @@
 java -jar xls2skos-x.y.z-onejar.jar
 ```
 You should see the help message given below, with all the options documented.
-4. Create an Excel file from the [formatting instructions in the documentation](http://labs.sparna.fr/convert#documentation).
+4. Create an Excel file from the [formatting instructions in the documentation](http://labs.sparna.fr/skos-play/convert#documentation).
 5. Run a command similar to this one to generate a SKOS file from the Excel file
 ```
 #!bash
