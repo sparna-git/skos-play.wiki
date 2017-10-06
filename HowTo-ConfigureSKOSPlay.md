@@ -24,6 +24,7 @@ JAVA_OPTS="-Djava.awt.headless=true -Xmx1024m -Xms256m -XX:+UseConcMarkSweepGC -
 #### skosplay.thesaurus.directory ####
 
 * Path to the directory containing additionnal thesaurus examples. This directory should contain one subdirectory for every thesaurus you wish to make available by default in the application. Each subdirectory should contain one or more RDF files containing the thesaurus data.
+* This directory should also contain a file named "thesaurus-label.properties" that contain as keys the name of the subdirectories containing the data, and as values the label to display. This file is read as a Java resource file if you need multilingual labels (so in this case, you can create e.g. "thesaurus-label_en.properties" and "thesaurus-label_fr.properties").
 * Exemple :
 
 ```
@@ -31,7 +32,15 @@ JAVA_OPTS="-Djava.awt.headless=true -Xmx1024m -Xms256m -XX:+UseConcMarkSweepGC -
 
 skosplay.thesaurus.directory=/home/thomas/skosplay/data
 ```
+* Exemple of thesaurus-labels.properties
 
+```
+#!properties
+
+01-unesco=UNESCO Thesaurus
+02-eurovoc=EUROVOC Thesaurus (26 lang. + mapping to INSPIRE)
+03-reegle=Reegle clean energy thesaurus
+```
 
 #### skosplay.concepts.limit ####
 
