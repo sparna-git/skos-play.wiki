@@ -4,7 +4,7 @@ Starting with version 0.7.0, SKOS Play comes with a **command-line application t
 
 ## Instructions
 
-1. Download the file **skos-play-cli-x.y.z-onejar.jar** from the [download section](https://bitbucket.org/tfrancart/sparna/downloads);
+1. Download the file **skos-play-cli-x.y.z-onejar.jar** from the [download section](https://github.com/sparna-git/skos-play/releases);
 2. Make sure you have Java >= 6 installed and available;
 3. Open a terminal/prompt where you downloaded the command-line application, and run :
 
