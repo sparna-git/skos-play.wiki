@@ -2,6 +2,6 @@
 
 This is the documentation wiki for the applications created by Thomas Francart at [Sparna](http://www.sparna.fr).
 
-## [SKOS Play](SKOS Play)
+## [SKOS Play](SKOSPlay)
 
 ## [Excel to SKOS converter](HowTo-RunXls2SkosCommandLine)
