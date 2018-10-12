@@ -6,21 +6,17 @@ You will need Java and Maven installed on your machine to compile SKOS Play.
 
 
 ```
-#!bash
-
-  git clone https://bitbucket.org/tfrancart/sparna.git
+  git clone https://github.com/sparna-git/skos-play.git
 ```
 
 ## Compile ##
 
 
 ```
-#!bash
-
-  cd sparna/fr.sparna
+  cd skos-play/fr.sparna
   mvn clean install
 ```
 
 ## Get the compiled application ##
 
-The SKOS Play war file is generated under sparna/fr.sparna/rdf/skos/skos-play/target/skos-play-[version].war
+The SKOS Play war file is generated under skos-play/fr.sparna/rdf/skos/skos-play/target/skos-play-[version].war
