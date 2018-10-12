@@ -4,7 +4,7 @@
 
 ## Instructions
 
-1. Download the file **xls2skos-x.y.z-onejar.jar** from the [download section](https://bitbucket.org/tfrancart/sparna/downloads);
+1. Download the file **xls2skos-x.y.z-onejar.jar** from the [download section](https://github.com/sparna-git/skos-play/releases);
 2. Make sure you have Java >= 8 installed and available;
 3. Open a terminal/prompt where you downloaded the command-line application, and run :
 
