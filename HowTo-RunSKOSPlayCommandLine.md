@@ -9,7 +9,6 @@ Starting with version 0.7.0, SKOS Play comes with a **command-line application t
 3. Open a terminal/prompt where you downloaded the command-line application, and run :
 
 ```
-#!bash
 java -jar skos-play-cli-x.y.z-onejar.jar
 ```
 You should see the help message given below in Annex.
@@ -19,21 +18,18 @@ You should see the help message given below in Annex.
 Generate an alphabetical index in PDF (adjust the path to the file and the 2-letters language code) :
 
 ```
-#!bash
 java -jar skos-play-cli-0.7.0-onejar.jar alphabetical -i /path/to/skos/file.rdf -o alphabetical.pdf -l en
 ```
 
 Generate a hierarchical index in HTML (adjust the path to the file and the 2-letters language code) :
 
 ```
-#!bash
 java -jar skos-play-cli-0.7.0-onejar.jar hierarchical -i /path/to/skos/file.rdf -o hierarchy.html -f html -l en
 ```
 
 Generate a complete multilingual index in PDF, including alphabetical index, hierarchy, and translation tables (adjust the path to the file and the 2-letters language code) :
 
 ```
-#!bash
 java -jar skos-play-cli-0.7.0-onejar.jar complete -i /path/to/skos/file.rdf -o complete -l en -m
 ```
 
